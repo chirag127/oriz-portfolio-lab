@@ -41,17 +41,17 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.5",
+    "@biomejs/biome": "^2.6.9",
     "@chirag127/astro-test-utils": "^0.1.1",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitest/coverage-v8": "^4.1.10",
-    "@vitest/ui": "^4.1.10",
-    "happy-dom": "^20.11.2",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
+    "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
-    "vitest": "^4.1.10",
-    "wrangler": "^4.158.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0"
   }
 }
