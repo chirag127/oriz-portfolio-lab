@@ -3,3 +3,6 @@
 # This file handles filter patterns and threshold overrides.
 
 YAML_YAMLLINT_FILTER_REGEX_EXCLUDE: "(pnpm-lock\\.yaml)"
+
+ACTION_ZIZMOR_UNSECURED_ENV_VARIABLES:
+  - GITHUB_TOKEN
