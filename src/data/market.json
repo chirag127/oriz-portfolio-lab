@@ -1,14 +1,14 @@
 {
   "_meta": {
     "note": "Live market levels refreshed nightly by scripts/scrape.mjs via GitHub Actions. Seed values below are placeholders until the first scrape run. Forward return assumptions live in assets.json and are NOT auto-updated.",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "source": "scrape"
   },
   "nifty50": 25961.3,
   "nifty500tri": 24293.5,
   "sensex": null,
-  "gold_inr_10g": 108548,
-  "usdinr": 92.31,
+  "gold_inr_10g": 109744,
+  "usdinr": 92.19,
   "gsec10y": 0.068,
-  "sp500": 7345
+  "sp500": 6985
 }
