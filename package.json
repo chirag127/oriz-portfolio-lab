@@ -43,14 +43,14 @@
     "@astrojs/check": "^0.9.0",
     "@biomejs/biome": "^2.4.8",
     "@playwright/test": "^1.48.0",
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@vitest/coverage-v8": "^2.0.0",
-    "@vitest/ui": "^2.0.0",
-    "happy-dom": "^15.0.0",
-    "typescript": "^5.7.0",
-    "vitest": "^2.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
     "wrangler": "^4.102.0"
   }
 }
